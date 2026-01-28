@@ -1,6 +1,6 @@
 # Olá, eu sou a Dejatthorys! 👋
 
-Estudante de **Relações Internacionais** em constante exploração e aprendizagem. Atualmente, estou me aprofundando no mundo da programação através de novos projetos
+Estudante de **Relações Internacionais** em constante exploração e aprendizagem. Atualmente, estou me aprofundando no mundo da programação através de novos projetos.
 
 ## 🚀 Tech Journey
 
