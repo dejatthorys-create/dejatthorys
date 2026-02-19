@@ -1,4 +1,4 @@
-# Olá, eu sou a Dejatthorys! 👋
+# Olá, eu sou a MICHILONG! 👋
 
 Estudante de **Relações Internacionais** em constante exploração e aprendizagem. Atualmente, estou me aprofundando no mundo da programação através de novos projetos.
 
